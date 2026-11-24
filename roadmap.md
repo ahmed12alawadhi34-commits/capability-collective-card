@@ -1,3 +1,10 @@
+# Narrated factory explainer
+- [x] Add only the Meet our factory section immediately after the homepage hero.
+- [x] Build the single-audio player, Arabic WebVTT captions, five caption-synchronized GSAP scenes and WhatsApp CTA.
+- [x] Check for the MP3 on every load and render no section while it is missing; retain the timed VTT as the owner's replaceable placeholder.
+- [x] Verify 16:9/9:16 layouts, controls, caption/scene synchronization, WhatsApp URL, local media, 55 tests and clean browser console with a temporary intercepted MP3.
+- [ ] Verify the owner's real narration and timing — blocked until the MP3 and final VTT are uploaded; the section stays hidden until then.
+
 # 2026 catalog redesign — final version
 - [ ] Establish a distinctive architectural editorial design mixing cinematic navy with clean white commercial sections, preserving bilingual content and all features.
 - [ ] Rebuild the hero, navigation and shared section styling around the supplied 2026 catalog.

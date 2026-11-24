@@ -16,6 +16,7 @@ import { HomeProductStrip } from "@/components/HomeProductStrip";
 import { WhyChooseUs } from "@/components/WhyChooseUs";
 import { Capabilities } from "@/components/Capabilities";
 import { FinalQuote } from "@/components/FinalQuote";
+import { FactoryExplainer } from "@/components/FactoryExplainer";
 
 export const Route = createFileRoute("/")({
   head: () => ({ ...pageHead("/"), scripts: [localBusinessJsonLd()] }),
@@ -89,6 +90,7 @@ function Index() {
         <div className="hero-scroll-cue" aria-hidden><span>SCROLL TO DISCOVER</span><i /></div>
       </section>
 
+      <FactoryExplainer />
       <FactoryAbout compact />
       <GroupCompaniesRow />
       <WhyChooseUs />
