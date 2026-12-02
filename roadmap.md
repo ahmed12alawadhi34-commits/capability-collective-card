@@ -1,3 +1,9 @@
+# Al-Awadhi Group brand film
+- [x] Review the uploaded brief, recording, PDF-compatible group artwork and group website references without changing the factory website.
+- [ ] Build the seven-scene, 50-second bilingual playable film — awaiting the owner's choice of a standalone page or a page within this website.
+- [ ] Use only uploaded logo artwork; show names where logo files are absent. Music awaits the supplied track.
+- [ ] Verify playback, full years, continuous scenes and portrait/landscape layouts.
+
 # Narrated factory explainer
 - [x] Add only the Meet our factory section immediately after the homepage hero.
 - [x] Build the single-audio player, Arabic WebVTT captions, five caption-synchronized GSAP scenes and WhatsApp CTA.
