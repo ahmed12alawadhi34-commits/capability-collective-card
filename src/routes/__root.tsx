@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  useRouterState,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
@@ -114,14 +115,13 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const isFilm = useRouterState({ select: state => state.location.pathname === "/brand-film" });
 
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <LangProvider>
-        <SiteShell>
-          <Outlet />
-        </SiteShell>
+        {isFilm ? <Outlet /> : <SiteShell><Outlet /></SiteShell>}
       </LangProvider>
     </QueryClientProvider>
   );

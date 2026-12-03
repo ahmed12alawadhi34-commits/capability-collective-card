@@ -28,3 +28,4 @@
 - Standalone Vite/Start/Nitro configuration supports Cloudflare and Node presets; generate sitemap and robots during builds from the single SITE_URL in seo.ts.
 - Production security headers are centralized in src/lib/security-headers.ts, mirrored in public/_headers and applied to Fetch responses plus Nitro global route rules so SSR and static delivery remain protected across hosts; development avoids production framing restrictions needed for the embedded editor preview.
 - NOINDEX_PATHS in seo.ts drives route robots metadata and sitemap exclusions so hidden coming-soon pages remain reachable without being indexed.
+- Keep the group brand film in an isolated /brand-film route outside SiteShell, with a fixed-format scaled canvas and one audio-clock-driven GSAP master timeline, so factory pages and film synchronization remain independent.

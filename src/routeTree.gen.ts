@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as BrandFilmRouteImport } from './routes/brand-film'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as ProductsRouteImport } from './routes/products'
 import { Route as ProjectsRouteImport } from './routes/projects'
@@ -24,6 +25,11 @@ const IndexRoute = IndexRouteImport.update({
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BrandFilmRoute = BrandFilmRouteImport.update({
+  id: '/brand-film',
+  path: '/brand-film',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -50,6 +56,7 @@ const QuoteRoute = QuoteRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/brand-film': typeof BrandFilmRoute
   '/contact': typeof ContactRoute
   '/products': typeof ProductsRoute
   '/projects': typeof ProjectsRoute
@@ -58,6 +65,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/brand-film': typeof BrandFilmRoute
   '/contact': typeof ContactRoute
   '/products': typeof ProductsRoute
   '/projects': typeof ProjectsRoute
@@ -67,6 +75,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/brand-film': typeof BrandFilmRoute
   '/contact': typeof ContactRoute
   '/products': typeof ProductsRoute
   '/projects': typeof ProjectsRoute
@@ -74,13 +83,28 @@ export interface FileRoutesById {
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/about' | '/contact' | '/products' | '/projects' | '/quote'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/brand-film'
+    | '/contact'
+    | '/products'
+    | '/projects'
+    | '/quote'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/about' | '/contact' | '/products' | '/projects' | '/quote'
+  to:
+    | '/'
+    | '/about'
+    | '/brand-film'
+    | '/contact'
+    | '/products'
+    | '/projects'
+    | '/quote'
   id:
     | '__root__'
     | '/'
     | '/about'
+    | '/brand-film'
     | '/contact'
     | '/products'
     | '/projects'
@@ -90,6 +114,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  BrandFilmRoute: typeof BrandFilmRoute
   ContactRoute: typeof ContactRoute
   ProductsRoute: typeof ProductsRoute
   ProjectsRoute: typeof ProjectsRoute
@@ -110,6 +135,13 @@ declare module '@tanstack/react-router' {
       path: '/about'
       fullPath: '/about'
       preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/brand-film': {
+      id: '/brand-film'
+      path: '/brand-film'
+      fullPath: '/brand-film'
+      preLoaderRoute: typeof BrandFilmRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -146,6 +178,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  BrandFilmRoute: BrandFilmRoute,
   ContactRoute: ContactRoute,
   ProductsRoute: ProductsRoute,
   ProjectsRoute: ProjectsRoute,

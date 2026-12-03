@@ -4,6 +4,102 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Isolated brand-film tokens: the factory website retains its existing theme. */
+:root {
+  --film-deep: #0B2530;
+  --film-teal: #13505F;
+  --film-light: #8FD3E3;
+  --film-headline: #fff;
+  --film-english: #CFE9F0;
+  --film-glass: rgb(255 255 255 / 10%);
+  --film-border: rgb(255 255 255 / 25%);
+  --film-logo-surface: rgb(255 255 255 / 86%);
+  --film-shadow: 0 20px 60px rgb(0 0 0 / 20%);
+  --film-background: linear-gradient(145deg, var(--film-deep), var(--film-teal));
+  --film-reflection: linear-gradient(105deg, transparent 30%, rgb(255 255 255 / 14%) 50%, transparent 70%);
+  --film-edge-glow: linear-gradient(110deg, transparent 5%, rgb(143 211 227 / 16%) 30%, transparent 55%, rgb(143 211 227 / 12%) 80%, transparent);
+  --film-vignette: radial-gradient(ellipse at center, transparent 55%, rgb(0 0 0 / 30%) 100%);
+}
+.group-film-page { min-height:100svh; display:flex; align-items:center; justify-content:center; background:var(--film-deep); padding:20px; }
+.film-stage { position:relative; width:min(100%, calc((100svh - 40px) * 9 / 16)); aspect-ratio:9/16; overflow:hidden; background:var(--film-background); isolation:isolate; }
+.film-stage.is-landscape { width:min(100%, calc((100svh - 40px) * 16 / 9)); aspect-ratio:16/9; }
+.film-canvas { position:absolute; top:0; left:0; width:1080px; height:1920px; transform-origin:top left; color:var(--film-headline); background:var(--film-background); }
+.film-canvas.is-landscape { width:1920px; height:1080px; }
+.film-edge-light,.film-light-sweep,.film-vignette { position:absolute; inset:0; pointer-events:none; }
+.film-edge-light { background:var(--film-edge-glow); }
+.film-light-sweep { background:var(--film-reflection); }
+.film-vignette { background:var(--film-vignette); }
+.film-scene { position:absolute; inset:7%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:64px; opacity:0; pointer-events:none; text-align:center; }
+.film-intro { opacity:1; }
+.film-bi { display:flex; flex-direction:column; gap:14px; }
+.film-canvas .film-bi [lang="ar"] { font-family:"Noto Kufi Arabic",sans-serif; font-size:52px; font-weight:600; line-height:1.7; letter-spacing:0; text-wrap:balance; }
+.film-canvas .film-bi [lang="en"] { font-family:"Inter",sans-serif; font-size:36px; font-weight:400; line-height:1.35; color:var(--film-english); letter-spacing:0; text-wrap:balance; }
+.film-canvas .film-heading [lang="ar"] { font-size:76px; font-weight:700; }
+.film-canvas .film-heading [lang="en"] { font-size:40px; }
+.film-group-logo { width:81.4%; padding:60px; background:var(--film-logo-surface); border:1px solid var(--film-border); border-radius:8px; box-shadow:var(--film-shadow); }
+.film-group-logo img { width:100%; height:100%; max-height:650px; object-fit:contain; }
+.film-hairline { width:160px; height:2px; background:var(--film-border); }
+.film-identity { gap:110px; }
+.film-glass { position:relative; overflow:hidden; border:1px solid var(--film-border); background:var(--film-glass); box-shadow:var(--film-shadow); border-radius:8px; }
+.film-reflection { position:absolute; inset:0; background:var(--film-reflection); pointer-events:none; }
+.film-sector-grid { width:100%; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; }
+.film-sector { height:400px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:35px; }
+.film-sector > svg { width:116px; height:116px; color:var(--film-light); }
+.film-sector .film-bi [lang="ar"] { font-size:68px; white-space:nowrap; }
+.film-factory-line { margin-top:24px; }
+.film-companies { gap:35px; }
+.film-countries { width:100%; display:flex; flex-direction:column; gap:28px; }
+.film-country-label { display:flex; align-items:center; gap:18px; text-align:start; margin-bottom:12px; }
+.film-country-label > span { font-size:47px; }
+.film-country-label .film-bi { flex-direction:row; align-items:center; gap:20px; }
+.film-country-label .film-bi [lang="ar"] { font-size:36px; }
+.film-company-list { display:grid; gap:14px; }
+.film-company { min-height:172px; padding:18px; display:flex; align-items:center; gap:22px; }
+.film-logo-tile { width:132px; height:132px; flex:none; padding:9px; background:var(--film-logo-surface); border-radius:6px; }
+.film-logo-tile img { width:100%; height:100%; object-fit:contain; }
+.film-company-copy { flex:1; min-width:0; text-align:center; display:flex; align-items:center; gap:16px; }
+.film-company-copy .film-bi { flex:1; gap:4px; }
+.film-company-copy .film-bi [lang="ar"] { font-size:38px; line-height:1.5; }
+.film-company-copy .film-bi [lang="en"] { font-size:36px; line-height:1.2; }
+.film-year { font:500 38px/1.2 "Inter",sans-serif; color:var(--film-english); }
+.film-agency-wall { width:100%; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+.film-agency { height:200px; display:flex; align-items:center; justify-content:center; padding:24px; }
+.film-agency.has-logo { background:var(--film-logo-surface); }
+.film-agency img { width:100%; height:100%; object-fit:contain; }
+.film-agency > span { font:600 38px/1.3 "Inter",sans-serif; text-wrap:balance; }
+.film-agency:last-child { grid-column:2; }
+.film-website { pointer-events:auto; font:500 46px/1.4 "Inter",sans-serif; color:var(--film-english); }
+.film-start { position:absolute; inset:0; display:flex; align-items:flex-end; justify-content:center; padding-bottom:19%; background:linear-gradient(to top,var(--film-deep),transparent 45%); }
+.film-start .film-start-button { color:var(--film-headline); font-family:"Inter",sans-serif; height:auto; min-height:48px; padding:12px 16px; background:var(--film-glass); border:1px solid var(--film-border); }
+.film-controls { position:absolute; bottom:10px; left:10px; right:10px; display:flex; align-items:center; gap:3px; padding:3px; border-radius:6px; background:var(--film-deep); color:var(--film-headline); }
+.film-controls button { width:44px; height:44px; flex:none; color:var(--film-headline); }
+.film-controls input { min-width:0; flex:1; height:44px; accent-color:var(--film-light); }
+.film-audio-error { position:absolute; bottom:80px; left:5%; right:5%; background:var(--film-deep); color:var(--film-headline); text-align:center; padding:12px; font:14px/1.5 "Inter",sans-serif; }
+.film-canvas.is-landscape .film-scene { gap:35px; }
+.film-canvas.is-landscape .film-group-logo { width:55%; padding:28px; }
+.film-canvas.is-landscape .film-group-logo img { max-height:500px; }
+.film-canvas.is-landscape .film-identity { gap:45px; }
+.film-canvas.is-landscape .film-sector-grid { max-width:1400px; }
+.film-canvas.is-landscape .film-sector { height:260px; gap:12px; }
+.film-canvas.is-landscape .film-sector > svg { width:82px; height:82px; }
+.film-canvas.is-landscape .film-countries { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.film-canvas.is-landscape .film-country:first-child { grid-column:1/-1; }
+.film-canvas.is-landscape .film-country:first-child .film-company-list { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.film-canvas.is-landscape .film-company { min-height:180px; }
+.film-canvas.is-landscape .film-country:first-child .film-company { flex-direction:column; gap:8px; }
+.film-canvas.is-landscape .film-country:first-child .film-logo-tile { width:95px; height:95px; }
+.film-canvas.is-landscape .film-company-copy { gap:12px; }
+.film-canvas.is-landscape .film-country:first-child .film-company-copy { flex-direction:column; }
+.film-canvas.is-landscape .film-company-copy .film-bi [lang="ar"] { font-size:36px; }
+.film-canvas.is-landscape .film-companies { gap:20px; inset-block:7% 12%; }
+.film-canvas.is-landscape .film-companies .film-countries { gap:12px; }
+.film-canvas.is-landscape .film-company-copy .film-bi [lang="en"] { font-size:36px; }
+.film-canvas.is-landscape .film-year { font-size:36px; }
+.film-canvas.is-landscape .film-agency-wall { grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; }
+.film-canvas.is-landscape .film-agency { height:150px; }
+.film-canvas.is-landscape .film-agency:last-child { grid-column:2/4; justify-self:center; width:50%; }
+@media (max-width:600px) { .group-film-page { padding:0; } .film-stage { width:min(100%,calc(100svh * 9 / 16)); } .film-stage.is-landscape { width:100%; } .film-controls { left:4px; right:4px; bottom:4px; } }
+
 /*
  * Design system definition.
  *

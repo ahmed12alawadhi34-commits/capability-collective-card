@@ -1,8 +1,8 @@
 # Al-Awadhi Group brand film
 - [x] Review the uploaded brief, recording, PDF-compatible group artwork and group website references without changing the factory website.
-- [ ] Build the owner's revised six-scene, 47-second bilingual film at /brand-film with portrait/landscape playback; leave the factory pages unchanged.
-- [ ] Use only uploaded logo artwork; show names where logo files are absent. Select a calm cinematic instrumental soundtrack (owner authorized any suitable track).
-- [ ] Verify playback, full years, continuous scenes and portrait/landscape layouts.
+- [x] Build the owner's revised six-scene, 47-second bilingual film at /brand-film with portrait/landscape playback; leave the factory pages unchanged.
+- [x] Use original-colour logos from the uploaded group artwork and supplied Profilglass file; add a locally served original calm instrumental soundtrack with the requested fades; hide the Lovable badge.
+- [x] Play the full 47-second timeline and loop on a phone-sized screen; inspect all scenes in portrait/landscape, full years, loaded logos, mute and seeking; no empty scene samples, overflow or console errors; all 59 tests pass. Physical iPhone Safari and subjective soundtrack listening remain unverified.
 
 # Narrated factory explainer
 - [x] Add only the Meet our factory section immediately after the homepage hero.
