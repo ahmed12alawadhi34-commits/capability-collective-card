@@ -1,6 +1,7 @@
 # Al-Awadhi Group brand film
 - [ ] Arabic MP4 revision v2 only, no factory-site changes: add Aden and Kapy; use corrected Oman name; include all 19 verified agency logos in larger readable groups; new silver/white/cyan 3D animated direction.
-- [ ] Approve revised storyboard before rendering; then prepare higher-resolution authentic logo assets and render a new versioned MP4; verify every company/agency and scene plus soundtrack.
+- [x] Revised storyboard approved; prepared and visually checked higher-resolution original PDF logo crops for seven companies and nineteen agencies, including full MAB and Şişecam marks.
+- [ ] Render and verify new versioned Arabic 3D MP4 and soundtrack — background animator acp/sub_2nqenecc is producing the approved 60-second film.
 - [x] Review the uploaded brief, recording, PDF-compatible group artwork and group website references without changing the factory website.
 - [x] Build the owner's revised six-scene, 47-second bilingual film at /brand-film with portrait/landscape playback; leave the factory pages unchanged.
 - [x] Use original-colour logos from the uploaded group artwork and supplied Profilglass file; add a locally served original calm instrumental soundtrack with the requested fades; hide the Lovable badge.
